@@ -8,7 +8,7 @@ An all-in one tool that automatically activates, unlocks and downloads DLCs in *
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5**
-  [Releases Page]()
+  [Releases Page](https://github.com/American-Truck-Simulator-DLCUnlocker/.github/releases)
   
 * **Platform:** Windows
 * **Format:** `.zip` archive
